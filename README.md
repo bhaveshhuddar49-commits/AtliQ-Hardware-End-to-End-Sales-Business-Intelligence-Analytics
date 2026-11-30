@@ -43,28 +43,15 @@ Interactive dashboard connected live to MySQL, replacing manual Excel reporting.
 AtliQ Power BI Dashboard
 
 Project Structure
-project-atliq/
-├── src/
-│   ├── ETLpipeline.py         # Class-based ETL pipeline
-│   └── createMySQLEngine.py   # SQLAlchemy engine factory (env-var credentials)
-├── notebooks/
-│   ├── p0_data_overview.ipynb          # ERD review & raw data profiling
-│   ├── p1_init_data_cleaning.ipynb     # SQL-based data cleaning
-│   └── p2_sales_data_analysis.ipynb    # Full diagnostic SQL analysis
-├── powerbi/
-│   ├── atliq_dashboard.pbix          # PowerBI dashboard
-├── dump/
-│   └── db_dump.sql            # Source database dump
-├── .env.example               # Credential template
-├── requirements.txt
-└── README.md
+
 Quickstart
 1. Clone and install dependencies
 
 git clone <repo-url>
 cd project-atliq
 pip install -r requirements.txt
-2. Configure credentials
+2. Configure credentials<img width="1843" height="1030" alt="atliq_dashboard_pbi" src="https://github.com/user-attachments/assets/8ee5dfb1-325c-4a5c-a2b5-e1a21f8ac4ab" />
+
 
 cp .env.example .env
 # Edit .env with your MySQL credentials
