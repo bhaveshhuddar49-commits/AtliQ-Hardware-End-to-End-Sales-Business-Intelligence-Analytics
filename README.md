@@ -1,0 +1,2 @@
+# AtliQ-Hardware-End-to-End-Sales-Business-Intelligence-Analytics
+Developed an end-to-end data analytics solution using SQL, Python, Pandas, MySQL, and Power BI to analyze sales performance and business trends. Implemented data cleaning,  SQL queries, and interactive Power BI dashboards to track revenue, customer performance, and  delivering actionable business insights for data-driven decision-making.
